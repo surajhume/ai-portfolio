@@ -1,0 +1,4 @@
+faiss-cpu>=1.8.0,<2.0
+numpy>=1.21,<1.25; python_version < "3.9"
+numpy>=1.26,<2.0; python_version >= "3.9"
+pypdf>=5.0.0,<6.0
